@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOM - Assistente Logístico (Luxury Edition)</title>
+    <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=4BwJyT2aX0y3YBwIQx7Y5-Iupa2l8FPVfY5u6vvPp98lXCYxj4tPwnF6Nl_Ut_M8AqwmKqEGr88ck0TOT3iVAIJJg07wUHkZq--zy6diRfj1zADSCU9l0wUXd1AMtW_Fm4feIlN1P63YYu2ZzZVIAJixK_ypkG7pvMxsE3iTmHpZ9r62-xpXa5_RyHHdN6o3OAWDFRFh0vvRCKAZhyqTOsyNo4ok_be5Wtg-GIsDZsqWAUm9ClY_CH6RdEHUffQv6tJtBD7cVWsIxjLYsnhc7dgvEU0qTwI4-vLXeZT1-CppXQJTzHn2Mhw0Z0ldk879KR2QRg0Ae_H9zmZgBi36D2zzQbcFb4WE3N2ssch7fiPtE6NXURkQNKQHjF6ZFGWbW4ElV30unfhpe6zcIYOgKY4wdTsas9hPBuTdBB82wjSdtSp_OmwtufqLgQmX4cuvrYZO85T5VItlizZFZd6Cyot7QF3C27-ct14w0SaHd6_YKCW7FkGP03LlKMfVxTJp27KqE9cbOTGkGQgIWHx5AXHhIMSHEs8TRwiVO5uZYJ88N6c4lnj0xiTwhugEqqObB9o6JYUrAM7i4qPqtVvnh0yMIzKfdVgBsDuvtqtOJvcE3WnncihizDkCsTpyvdIaAYLPcdMJNoju5ZdlZQRClXvMB1yxwSoltjrfVJAXIyxeZH9quP49eYNy5FEOXqQNabQy0yUNDDM1Jja-nbOtjZG418wZOCte-8nczyCdd4P4lPA7dw0pT1vEz-8IskdkUjDeJVEYLrXJ2vjtU7A89c916bNVplLGgZLXgm0YExcGQ6BMfitFWwKRqusnFad3B1cUi4PFl1VL3ZFSfyGvO2x0K9fPNOyXJM_XKcCfBxBKO-lK685MiRoIfbWYwH2fKSyZfZBiROkkSaZk7WvYz0YXreevDFXpqMFr5m1vIIckuAjUzwJHi1SZLHKOoeEABxzqfslmvK6T7TrGc40STUH8bQADl61DMrtna34AE2nYM38aUX1GbPJIMpR2VZeK00Axv3RpUzof4-NFPH893UuUFHYgb-X0V_GJtG1Anue-CozgXX4n8HK5tTAlDVXrOMg0ptdvKurkMVmIwWgy0UVcTTtXYkAxxHr2kihN5y0fGwX5MYnvOfIni4T0rM2twVTaugOSK5AvzU5sihHZJ_9O3jRk-T5OGiGUeTQiBavnKzLeerICzu8M5b3nWPNsf1ibqc4KbPypIMtIFDJiAIVmKIDsep1uWjvyMz1zJnT9neAhVIbtEMT7F9nJg2_ExVofFdcjIgB1XRBmcrwBPWUFHcGKulzDSiTwZA3-I0o5ah9H2TzW2hqzmiBiF6yzf9rOCU1bgnZScj2LpT8wk9jVNIEMbqoPT-w1lAWnITK9vGwyiXlYrveMq8VO2I6m2dT8F9pH-FP4B9ucnpBhHmFxVpiRazI9CZ47Bzk7j4tPI1pBAllpPLwCiUHm8tFfACMiTYTMJ0bNJOWr501BtKmIawCRwDf_LJSOmpQFQgPJWda14XcCmW1nS3b3EhxQXUvAk4PB0Jo_Nu4PJDUd6tuqEwA8CV6sUIl_85bzPBAFl6Q45eqUYQzmPdeB-5o0fSZqWFh5DVvLm0L0t9YstLcODhxNTws2Ao5Sn1g8O683oWE5Harn1-Sifnl-yrDvBIe6VrelWsYwl0-BtbS8vA" nonce="4c0e6acaf3f563daa60612e70015f7db" charset="UTF-8"></script><script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+        /* LUXURY FONTS & VARIABLES */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500&display=swap');
+
+        :root {
+            --gold-primary: #d4af37;
+            --gold-light: #f3e5ab;
+            --gold-dark: #aa8c2c;
+            --obsidian: #050505;
+            --glass-bg: rgba(20, 20, 20, 0.6);
+            --glass-border: rgba(212, 175, 55, 0.2);
+            --glow-color: rgba(212, 175, 55, 0.3);
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--obsidian);
+            color: #e5e5e5;
+            overflow: hidden;
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(30, 30, 30, 1) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(20, 20, 20, 1) 0%, transparent 40%),
+                linear-gradient(135deg, #000000 0%, #0a0a0a 100%);
+            transition: background 1s ease;
+        }
+
+        /* TIPOGRAFIA */
+        .font-serif-display { font-family: 'Playfair Display', serif; letter-spacing: 0.05em; }
+        .font-sans-elegant { font-family: 'Montserrat', sans-serif; letter-spacing: 0.15em; text-transform: uppercase; }
+
+        /* --- VISUALIZADOR DE FREQUÊNCIA (EQUALIZADOR) --- */
+        .equalizer-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            height: 150px;
+            width: 100%;
+            max-width: 500px;
+            position: relative;
+            transition: opacity 1s;
+            z-index: 20;
+        }
+
+        .processing-aura {
+            position: absolute;
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background: radial-gradient(circle, var(--glow-color) 0%, transparent 70%);
+            animation: pulse-aura 3s infinite ease-in-out;
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+        
+        .state-processing .processing-aura { opacity: 1; }
+
+        @keyframes pulse-aura {
+            0% { transform: scale(0.8); opacity: 0.2; }
+            50% { transform: scale(1.2); opacity: 0.5; }
+            100% { transform: scale(0.8); opacity: 0.2; }
+        }
+
+        .bar {
+            width: 4px;
+            background: var(--gold-primary);
+            border-radius: 2px;
+            height: 4px;
+            transition: all 0.1s ease;
+            box-shadow: 0 0 15px var(--glow-color);
+        }
+
+        /* Estados Visuais Refinados */
+        .state-idle .bar { height: 2px; background: #333; box-shadow: none; opacity: 0.3; }
+        .state-standby .bar { height: 1px; background: #222; opacity: 0.1; animation: none; }
+        
+        .state-scanning .bar { 
+            background: var(--gold-primary); 
+            animation: pulse-scan 2s ease-in-out infinite; 
+        }
+        .state-processing .bar {
+             background: #e2e8f0; /* Platina para processamento */
+             animation: pulse-scan 0.6s ease-in-out infinite;
+             box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+        }
+        .state-listening .bar {
+            background: var(--gold-light);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.6);
+            animation: wave-listen 0.6s ease-in-out infinite alternate;
+        }
+        .state-speaking .bar {
+            background: var(--gold-primary);
+            box-shadow: 0 0 25px var(--gold-primary);
+            animation: wave-speak 0.5s ease-in-out infinite alternate;
+        }
+
+        .bar:nth-child(1) { animation-delay: 0.0s; }
+        .bar:nth-child(2) { animation-delay: 0.1s; }
+        .bar:nth-child(3) { animation-delay: 0.2s; }
+        .bar:nth-child(4) { animation-delay: 0.3s; }
+        .bar:nth-child(5) { animation-delay: 0.4s; }
+        .bar:nth-child(6) { animation-delay: 0.5s; }
+        .bar:nth-child(7) { animation-delay: 0.4s; }
+        .bar:nth-child(8) { animation-delay: 0.3s; }
+        .bar:nth-child(9) { animation-delay: 0.2s; }
+        .bar:nth-child(10) { animation-delay: 0.1s; }
+        .bar:nth-child(11) { animation-delay: 0.0s; }
+
+        @keyframes pulse-scan { 0%, 100% { height: 4px; opacity: 0.3; } 50% { height: 24px; opacity: 1; } }
+        @keyframes wave-listen { 0% { height: 10px; } 100% { height: 60px; } }
+        @keyframes wave-speak { 0% { height: 20px; } 100% { height: 130px; } }
+
+        /* --- UI ELEMENTS --- */
+        #sleepMask { transition: opacity 1.5s ease; background: #000; }
+        .mode-standby #sleepMask { opacity: 1; pointer-events: auto; }
+        
+        /* Glass Panel Generico */
+        .glass-panel {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+
+        /* Webcam HUD */
+        .hud-cam-wrapper {
+            position: fixed; bottom: 30px; left: 30px; width: 240px; height: 160px;
+            border-radius: 4px; overflow: hidden;
+            transition: all 0.5s ease;
+        }
+        .mode-standby .hud-cam-wrapper { opacity: 0; transform: translateY(20px); }
+
+        #liveVideo { width: 100%; height: 100%; object-fit: cover; opacity: 0.6; filter: grayscale(100%) contrast(1.2) sepia(10%); }
+        .hud-overlay { position: absolute; inset: 0; border: 1px solid var(--glass-border); box-shadow: inset 0 0 30px rgba(0,0,0,0.8); pointer-events: none; }
+        .hud-label { 
+            position: absolute; top: 0; left: 0; right: 0; 
+            font-size: 9px; color: var(--gold-light); 
+            font-family: 'Montserrat', sans-serif; letter-spacing: 2px;
+            background: rgba(0,0,0,0.8); padding: 6px; text-align: center;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .transcript-container { 
+            text-align: center; max-width: 900px; padding: 0 20px; 
+            transition: opacity 0.5s; position: relative; z-index: 20; min-height: 80px; 
+        }
+        .mode-standby .transcript-container { opacity: 0; }
+        
+        #liveTranscript { 
+            transition: opacity 1s ease; 
+            font-family: 'Playfair Display', serif; 
+            font-style: italic;
+            color: #d4d4d4;
+            text-shadow: 0 0 20px rgba(255,255,255,0.1);
+        }
+        .typing-cursor::after { content: ''; border-right: 1px solid var(--gold-primary); animation: blink 1s step-start infinite; margin-left: 4px; }
+        @keyframes blink { 50% { opacity: 0; } }
+
+        /* STATUS BADGE LUXURY */
+        .status-badge-luxury {
+            padding: 10px 30px;
+            border-radius: 50px;
+            color: var(--gold-light);
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            display: flex; align-items: center; gap: 10px;
+            transition: all 0.3s;
+        }
+        .status-dot-luxury { width: 6px; height: 6px; border-radius: 50%; background: var(--gold-primary); box-shadow: 0 0 10px var(--gold-primary); }
+
+        /* DATA CARD (HUD Visual) */
+        #dataCard {
+            position: fixed; top: 50%; right: 40px; transform: translateY(-50%) translateX(150%);
+            width: 340px;
+            padding: 0; 
+            color: #e2e8f0;
+            transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+            z-index: 40;
+            border-radius: 8px;
+        }
+        #dataCard.visible { transform: translateY(-50%) translateX(0); }
+
+        .card-header-luxury { 
+            padding: 18px 24px; 
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1); 
+            font-family: 'Montserrat', sans-serif; 
+            font-size: 11px; 
+            letter-spacing: 0.2em; 
+            color: var(--gold-primary); 
+            display: flex; align-items: center; gap: 12px;
+            background: rgba(10, 10, 10, 0.6);
+        }
+        .card-body-luxury { padding: 24px; background: rgba(10, 10, 10, 0.4); }
+        
+        .card-row { display: flex; justify-content: space-between; margin-bottom: 14px; border-bottom: 1px solid rgba(255,255,255,0.03); padding-bottom: 6px; }
+        .card-label { font-size: 9px; color: #777; font-family: 'Montserrat', sans-serif; letter-spacing: 0.15em; }
+        .card-value { font-size: 14px; color: #f1f5f9; font-family: 'Playfair Display', serif; font-weight: 500; }
+
+        /* BOTÃO INICIAL */
+        .btn-luxury {
+            background: transparent; color: var(--gold-light); border: 1px solid var(--gold-primary);
+            padding: 15px 50px; font-family: 'Montserrat', sans-serif; font-size: 11px;
+            letter-spacing: 0.3em; text-transform: uppercase; transition: all 0.5s ease;
+            position: relative; overflow: hidden; cursor: pointer;
+        }
+        .btn-luxury:hover { background: var(--gold-primary); color: #050505; box-shadow: 0 0 40px var(--glow-color); }
+
+        .credits-footer { position: fixed; bottom: 30px; right: 30px; text-align: right; opacity: 0.3; transition: opacity 0.3s; z-index: 40; }
+        .credits-footer:hover { opacity: 0.8; }
+        .credits-text { font-family: 'Montserrat', sans-serif; font-size: 9px; color: #666; letter-spacing: 2px; }
+        .credits-name { color: var(--gold-dark); margin-top: 2px; }
+
+        #tomResponseContainer { display: none; } /* Mantém oculto */
+    </style>
+</head>
+<body class="h-screen w-screen flex flex-col items-center justify-center relative">
+
+    <!-- Standby Mask -->
+    <div id="sleepMask" class="absolute inset-0 bg-black z-40 opacity-0 pointer-events-none flex items-center justify-center">
+        <div class="text-neutral-700 animate-pulse flex flex-col items-center">
+            <i class="fas fa-power-off text-3xl mb-6 opacity-30" style="color: var(--gold-dark);"></i>
+            <span class="font-sans-elegant text-[10px] tracking-[0.4em]">SISTEMA EM REPOUSO</span>
+        </div>
+    </div>
+
+    <!-- Start Overlay -->
+    <div id="startOverlay" class="absolute inset-0 z-[100] bg-[#050505] flex flex-col items-center justify-center text-center p-8 transition-opacity duration-700">
+        <div class="mb-12 relative">
+            <div class="absolute inset-0 bg-yellow-600 blur-[80px] opacity-10 rounded-full"></div>
+            <i class="fas fa-gem text-6xl mb-4 relative z-10" style="color: var(--gold-primary); text-shadow: 0 0 30px var(--glow-color);"></i>
+        </div>
+        <h1 class="font-serif-display text-7xl mb-4 font-medium text-white tracking-tight">TOM</h1>
+        <p class="text-neutral-500 mb-16 font-sans-elegant text-[10px]">Logística • Inteligência • Exclusividade</p>
+        <button id="btnStart" class="btn-luxury">Inicializar</button>
+    </div>
+
+    <!-- Main UI -->
+    <main class="flex flex-col items-center justify-center w-full h-full p-4 relative z-10 opacity-0 transition-opacity duration-1000 gap-16" id="mainInterface">
+        
+        <!-- Status Header -->
+        <div class="flex flex-col items-center mt-8">
+            <div class="status-badge-luxury glass-panel" id="statusBadge">
+                <span id="statusDot" class="status-dot-luxury"></span>
+                <span id="statusText">AGUARDANDO COMANDO</span>
+            </div>
+        </div>
+
+        <!-- Centro: Equalizador -->
+        <div id="equalizer" class="equalizer-container state-idle">
+            <div class="processing-aura"></div>
+            <!-- 11 Barras -->
+            <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+            <div class="bar" style="height: 10px;"></div>
+            <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+        </div>
+
+        <!-- Base: Transcrição -->
+        <div class="transcript-container mb-12">
+            <div class="min-h-[60px] flex flex-col items-center justify-center">
+                <p class="font-sans-elegant text-[9px] text-neutral-600 mb-4">RECONHECIMENTO DE VOZ</p>
+                <h2 id="liveTranscript" class="text-2xl md:text-4xl font-serif-display text-white typing-cursor opacity-0 leading-relaxed">...</h2>
+            </div>
+            <div id="tomResponseContainer"><p id="tomResponse">...</p></div>
+        </div>
+    </main>
+
+    <!-- Webcam HUD -->
+    <div class="hud-cam-wrapper glass-panel opacity-0 transition-opacity duration-1000" id="camHUD">
+        <video id="liveVideo" autoplay playsinline muted></video>
+        <div class="hud-overlay"></div>
+        <div class="hud-label">SENSOR VISUAL 01</div>
+        <div class="absolute bottom-3 right-3 flex items-center gap-2">
+             <div id="camMotionStatus" class="text-[8px] font-sans-elegant text-neutral-400">ESTÁTICO</div>
+             <div id="camMotionDot" class="w-1 h-1 rounded-full bg-neutral-500"></div>
+        </div>
+    </div>
+
+    <!-- Data Card HUD -->
+    <div id="dataCard" class="glass-panel">
+        <div class="card-header-luxury">
+            <i class="fas fa-database"></i>
+            <span>FICHA TÉCNICA</span>
+        </div>
+        <div id="cardContent" class="card-body-luxury"></div>
+    </div>
+
+    <canvas id="motionCanvas" class="hidden"></canvas>
+
+    <!-- Credits Footer -->
+    <div class="credits-footer">
+        <p class="credits-text">DEVELOPED BY</p>
+        <p class="credits-text credits-name">WELLIGTON FERREIRA</p>
+    </div>
+
+    <!-- MODULE SCRIPT -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getFirestore, collection, getDocs } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyByll4JEy9rOjgkOWT4DCsKdJjmNVUosVI",
+            authDomain: "controle-de-estoque-65575.firebaseapp.com",
+            projectId: "controle-de-estoque-65575",
+            storageBucket: "controle-de-estoque-65575.firebasestorage.app",
+            messagingSenderId: "1012381885255",
+            appId: "1:1012381885255:web:61ec7900ba6c94370ee262",
+            measurementId: "G-ZY0FJG1Q34"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+
+        const apiKey = ""; 
+
+        // --- SOUND EFFECTS ---
+        function getAudioContext() {
+            if (!window.tomAudioCtx) {
+                const AudioContext = window.AudioContext || window.webkitAudioContext;
+                if (AudioContext) {
+                    window.tomAudioCtx = new AudioContext();
+                }
+            }
+            return window.tomAudioCtx;
+        }
+        
+        function playSFX(type) {
+            const audioCtx = getAudioContext();
+            if (!audioCtx) return;
+            if (audioCtx.state === 'suspended') audioCtx.resume().catch(e => {});
+            
+            const now = audioCtx.currentTime;
+            const osc = audioCtx.createOscillator();
+            const gainNode = audioCtx.createGain();
+            osc.connect(gainNode);
+            gainNode.connect(audioCtx.destination);
+
+            if (type === 'listening') {
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(1200, now); 
+                osc.frequency.exponentialRampToValueAtTime(2000, now + 0.3); 
+                gainNode.gain.setValueAtTime(0, now);
+                gainNode.gain.linearRampToValueAtTime(0.05, now + 0.05);
+                gainNode.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+                osc.start(now); osc.stop(now + 0.3);
+            } else if (type === 'standby') {
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(400, now);
+                osc.frequency.exponentialRampToValueAtTime(100, now + 1.5);
+                gainNode.gain.setValueAtTime(0.03, now);
+                gainNode.gain.linearRampToValueAtTime(0, now + 1.5);
+                osc.start(now); osc.stop(now + 1.5);
+            }
+        }
+
+        // --- LOCAL DATA ---
+        const fleetDatabase = [
+            { id: 1, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9B93", renavam: "1430151703", cor: "BRANCA", ano: 2025, unidade: "CONSELHO", lotacao: "BACANGA", motoristas: "WILTON X LOURIVAL" },
+            { id: 2, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9D53", renavam: "1430152700", cor: "BRANCA", ano: 2025, unidade: "ABRIGO", lotacao: "ABRIGO POP RUA", motoristas: "JAILSON" },
+            { id: 3, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9E23", renavam: "1430153137", cor: "BRANCA", ano: 2025, unidade: "SEMCAS", lotacao: "GABINETE", motoristas: "ISIS CAROLINE" },
+            { id: 4, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9E73", renavam: "1430154206", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "JANAINA", motoristas: "PAULO RODOLFO" },
+            { id: 5, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9E83", renavam: "1430153030", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "BEQUIMÃO", motoristas: "JOSE DE RIBAMAMR" },
+            { id: 6, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9E93", renavam: "1430154184", cor: "BRANCA", ano: 2025, unidade: "ABRIGO", lotacao: "ABRIGO ACOLHER E AMAR", motoristas: "LÁZARO X MARCELO GAMA" },
+            { id: 7, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9F03", renavam: "1430153064", cor: "BRANCA", ano: 2025, unidade: "CREAS", lotacao: "BACANGA", motoristas: "ALEX" },
+            { id: 8, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9F23", renavam: "1430153072", cor: "BRANCA", ano: 2025, unidade: "SEMCAS", lotacao: "BUSCA ATIVA", motoristas: "ALEXANDRO" },
+            { id: 9, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9F33", renavam: "1430154222", cor: "BRANCA", ano: 2025, unidade: "CONSELHO", lotacao: "CIDADE OPERARIA", motoristas: "JOSEMBERG X JEFFERSON" },
+            { id: 10, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9F43", renavam: "1430153083", cor: "BRANCA", ano: 2025, unidade: "CONSELHO", lotacao: "SÃO FRANCISCO", motoristas: "PAULO P. X BRITO" },
+            { id: 11, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9F53", renavam: "1430153102", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "VINHAIS", motoristas: "MARCOS AURÉLIO" },
+            { id: 12, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9F73", renavam: "1430152734", cor: "BRANCA", ano: 2025, unidade: "CREAS", lotacao: "CID OPERARIA", motoristas: "ADOLFO" },
+            { id: 13, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9F93", renavam: "1430154338", cor: "BRANCA", ano: 2025, unidade: "ABRIGO", lotacao: "ABRIGO CENTRO POP CENTRO", motoristas: "AUGUSTO CESAR" },
+            { id: 14, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9G13", renavam: "1430152750", cor: "BRANCA", ano: 2025, unidade: "SEMCAS", lotacao: "NUBERVANIA", motoristas: "RENATO VIANA" },
+            { id: 15, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9G73", renavam: "1430154354", cor: "BRANCA", ano: 2025, unidade: "CONSELHO", lotacao: "COROADINHO", motoristas: "ERLISON" },
+            { id: 16, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9G83", renavam: "1430152904", cor: "BRANCA", ano: 2025, unidade: "PROCAD", lotacao: "PROCAD", motoristas: "GEILSON" },
+            { id: 17, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9H13", renavam: "1430152920", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "COHAB", motoristas: "CARLOS RUBEM" },
+            { id: 18, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9H33", renavam: "1430154346", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "CENTRO", motoristas: "LUIZ AUGUSTO" },
+            { id: 19, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9H43", renavam: "1430154362", cor: "BRANCA", ano: 2025, unidade: "PLANTÃO/APOIO", lotacao: "SEMCAS", motoristas: "CESAR X LEON X MARIA ZILDA" },
+            { id: 20, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9H53", renavam: "1430153510", cor: "BRANCA", ano: 2025, unidade: "PROCAD", lotacao: "PROCAD", motoristas: "EDILSON" },
+            { id: 21, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9H63", renavam: "1430154052", cor: "BRANCA", ano: 2025, unidade: "SEMCAS", lotacao: "MANUTENÇÃO", motoristas: "WELLIGTON LUIS" },
+            { id: 22, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9H83", renavam: "1430154095", cor: "BRANCA", ano: 2025, unidade: "CONSELHO", lotacao: "CENTRO", motoristas: "YVES X CARLOS EDUARDO" },
+            { id: 23, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9I03", renavam: "1430154109", cor: "BRANCA", ano: 2025, unidade: "ABRIGO", lotacao: "ABRIGO CAT", motoristas: "RÔMULO" },
+            { id: 24, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9I13", renavam: "1430154117", cor: "BRANCA", ano: 2025, unidade: "SEMCAS", lotacao: "LOGISTICA", motoristas: "X" },
+            { id: 25, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9I33", renavam: "1430154133", cor: "BRANCA", ano: 2025, unidade: "ABRIGO", lotacao: "ABRIGO R.I", motoristas: "VINÍCIUS CORREA X MARCOS DA CONCEIÇÃO" },
+            { id: 26, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9I43", renavam: "1430154141", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "COROADINHO", motoristas: "CLAUDIO CASTRO" },
+            { id: 27, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9I63", renavam: "1430154168", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "VILA BACANGA", motoristas: "JOSEVALDO SANTOS" },
+            { id: 28, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9I73", renavam: "1430153003", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "ANJO DA GUARDA", motoristas: "BRENO OTÁVIO" },
+            { id: 29, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9I93", renavam: "1430153021", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "CIDADE OPERARIA", motoristas: "REGINALDO COSTA" },
+            { id: 30, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9J53", renavam: "1430152939", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "VILA NOVA", motoristas: "ALMIR GASPAR" },
+            { id: 31, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9J73", renavam: "1430152963", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "MARACANÃ", motoristas: "JOSE REINALDO" },
+            { id: 32, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9J83", renavam: "1430152971", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "ESTIVA", motoristas: "GUILHERME" },
+            { id: 33, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0A13", renavam: "1430152980", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "SÃO RAIMUNDO", motoristas: "TEOGENES FREITAS" },
+            { id: 34, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0A33", renavam: "1430152998", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "JOÃO DE DEUS", motoristas: "FÁBIO ABREU" },
+            { id: 35, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0A43", renavam: "1430152688", cor: "BRANCA", ano: 2025, unidade: "SEMCAS", lotacao: "T.I", motoristas: "CRISTIANO x ALBIMAR" },
+            { id: 36, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0A53", renavam: "1430152572", cor: "BRANCA", ano: 2025, unidade: "SEMCAS", lotacao: "CMAS", motoristas: "CARLOS CESAR X PAULO LIMA X SEBASTIÃO ELIOTERIO" },
+            { id: 37, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0A73", renavam: "1430152610", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "LIBERDADE", motoristas: "MOISES PONTES" },
+            { id: 38, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0A83", renavam: "1430152637", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "TURU", motoristas: "X" },
+            { id: 39, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0A93", renavam: "1430152645", cor: "BRANCA", ano: 2025, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "ANTONIO DA MERCÊS, JORGE SANTOS, DOMINGOS TEODORO, MARCONE PINHEIRO, WALDEMAR TROCCOLI, ELYENILDO SANTOS" },
+            { id: 40, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0B53", renavam: "1430154208", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "BAIRRO DE FÁTIMA", motoristas: "MAYCON JOHN" },
+            { id: 41, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0B73", renavam: "1430152467", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "CIDADE OLIMPICA", motoristas: "X" },
+            { id: 42, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0C13", renavam: "1430152513", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "SÃO FRANCISCO", motoristas: "MARCIO LUIS" },
+            { id: 43, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0C53", renavam: "1430152521", cor: "BRANCA", ano: 2025, unidade: "CONSELHO", lotacao: "SÃO RAIMUNDO", motoristas: "JOMAR X CRISTIAN" },
+            { id: 44, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0D03", renavam: "1430152386", cor: "BRANCA", ano: 2025, unidade: "CONSELHO", lotacao: "ZONA RURAL", motoristas: "DANIELSON X ANTONIO AIRES" },
+            { id: 45, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0D73", renavam: "1430152343", cor: "BRANCA", ano: 2025, unidade: "CRAS", lotacao: "ANIL", motoristas: "MATEUS LIMA" },
+            { id: 46, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TRZ9G63", renavam: "1430152777", cor: "BRANCA", ano: 2025, unidade: "SEMCAS", lotacao: "JURIDICO", motoristas: "NADIA DE CASTRO" },
+            { id: 47, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0B93", renavam: "1430152505", cor: "BRANCA", ano: 2025, unidade: "PROCAD", lotacao: "PROCAD", motoristas: "WILSON MACHADO" },
+            { id: 48, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0D43", renavam: "1430152360", cor: "BRANCA", ano: 2025, unidade: "SEMCAS", lotacao: "CMDCA", motoristas: "MANOEL DE DEUS" },
+            { id: 49, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0C73", renavam: "1430152556", cor: "BRANCA", ano: 2025, unidade: "CEDIDO", lotacao: "ANDES", motoristas: "IRAN DOMINICI" },
+            { id: 50, marca: "FIAT", modelo: "ARGO DRIVE 1.0", placa: "TSA0B13", renavam: "1430152653", cor: "BRANCA", ano: 2025, unidade: "PROCAD", lotacao: "PROCAD", motoristas: "ANTONIO BREU" },
+            { id: 51, marca: "CITROEN", modelo: "AIRCROSS", placa: "PTD7251", renavam: "1150257773", cor: "BRANCA", ano: 2016, unidade: "SEMCAS", lotacao: "CMDI", motoristas: "FRANCISCO CARLOS" },
+            { id: 52, marca: "JEEP", modelo: "RENEGADE", placa: "PTY6B16", renavam: "", cor: "BRANCO", ano: "2020", unidade: "CONSELHO", lotacao: "ANIL", motoristas: "ALÍPIO X JOEL" },
+            { id: 53, marca: "JEEP", modelo: "RENEGADE", placa: "PTY6B28", renavam: "", cor: "BRANCO", ano: "2021", unidade: "CONSELHO", lotacao: "LUIZÃO", motoristas: "WELLIGTON BALTAZAR" },
+            { id: 54, marca: "FIAT", modelo: "CRONOS", placa: "ROQ1G69", renavam: "", cor: "BRANCO", ano: "2022", unidade: "CONSELHO", lotacao: "COHAB", motoristas: "THIAGO X NAGIB" },
+            { id: 55, marca: "FIAT", modelo: "UNO", placa: "PTL-7170", renavam: "", cor: "PRATA", ano: "N/A", unidade: "SEMCAS", lotacao: "MANUTENÇÃO", motoristas: "LUCAS DE OLIVEIRA" },
+            { id: 56, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G55", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 57, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G65", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 58, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G77", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 59, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G80", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 60, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G81", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 61, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G84", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 62, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G85", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 63, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G86", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 64, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G87", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 65, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G89", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 66, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G92", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 67, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G93", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 68, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "ROO9G95", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 69, marca: "VOLKSWAGEN", modelo: "NEOBUS", placa: "PBX4I32", renavam: "", cor: "AZUL", ano: 2022, unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "CATEGORIAS D" },
+            { id: 70, marca: "FORD", modelo: "FORDKA", placa: "PTS4B33", renavam: "", cor: "BRANCO", ano: 2022, unidade: "ABRIGO", lotacao: "ACOLHER E AMAR", motoristas: "FALHA MECÂNICA - PARA MANUTENÇÃO" },
+            { id: 71, marca: "CITROEN", modelo: "AIRCROSS", placa: "PTZ4E90", renavam: "", cor: "BRANCO", ano: 2019, unidade: "SEMCAS", lotacao: "CMDI", motoristas: "FALHA MECÂNICA - PARA MANUTENÇÃO" },
+            { id: 72, marca: "FIAT", modelo: "PALIO WEEKEND", placa: "OJC9316", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "CEDIDO", lotacao: "COLISEU", motoristas: "COLISEU" },
+            { id: 73, marca: "FIAT", modelo: "PALIO WEEKEND", placa: "OJD3288", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "SEMCAS", lotacao: "PÁTIO COLISEU", motoristas: "FALHA MECÂNICA - PARA MANUTENÇÃO" },
+            { id: 74, marca: "FIAT", modelo: "PALIO WEEKEND", placa: "OJD2251", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "SEMCAS", lotacao: "PÁTIO COLISEU", motoristas: "FALHA MECÂNICA - PARA MANUTENÇÃO" },
+            { id: 75, marca: "FIAT", modelo: "PALIO WEEKEND", placa: "OJC9326", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "SEMCAS", lotacao: "PÁTIO COLISEU", motoristas: "FALHA MECÂNICA - PARA MANUTENÇÃO" },
+            { id: 76, marca: "FIAT", modelo: "PALIO WEEKEND", placa: "OJC9336", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "SEMCAS", lotacao: "PÁTIO COLISEU", motoristas: "FALHA MECÂNICA - PARA MANUTENÇÃO" },
+            { id: 77, marca: "FIAT", modelo: "PALIO WEEKEND", placa: "OJD2952", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "SEMCAS", lotacao: "PÁTIO COLISEU", motoristas: "FALHA MECÂNICA - PARA MANUTENÇÃO" },
+            { id: 78, marca: "FIAT", modelo: "PALIO WEEKEND", placa: "OJD3823", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "SEMCAS", lotacao: "PÁTIO COLISEU", motoristas: "FALHA MECÂNICA - PARA MANUTENÇÃO" },
+            { id: 79, marca: "VOLKSWAGEN", modelo: "KOMBI", placa: "NHR0601", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "SEMCAS", lotacao: "SEMCAS", motoristas: "FALHA MECÂNICA - PARA MANUTENÇÃO" },
+            { id: 80, marca: "FIAT", modelo: "TORO", placa: "SNA-4E78", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "SEMCAS", lotacao: "MANUTENÇÃO", motoristas: "TONY FRANCO" },
+            { id: 81, marca: "FIAT", modelo: "TORO", placa: "SNA-4E79", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "SEMCAS", lotacao: "GABINETE", motoristas: "TAMARA ARAUJO" },
+            { id: 82, marca: "NISSAN", modelo: "FRONTIER", placa: "SMM-8E44", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "SEMCAS", lotacao: "LOGÍSTICA", motoristas: "ARTHUR CASTRO" },
+            { id: 83, marca: "TOYOTA", modelo: "HILUX", placa: "SNA-7B68", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "SEMCAS", lotacao: "ADJUNTO DE GESTÃO", motoristas: "MARCUS DE CASTRO (ADJUNTO)" },
+            { id: 84, marca: "RENAULT", modelo: "OROCH", placa: "SMN-2I43", renavam: "", cor: "PRATA", ano: "N/A", unidade: "INSTITUTOS", lotacao: "INSTITUTOS", motoristas: "MAURICIO SOUSA DE CARVALHO" },
+            { id: 85, marca: "FIAT", modelo: "UNO", placa: "RNI-8I39", renavam: "", cor: "PRETO", ano: "N/A", unidade: "INSTITUTOS", lotacao: "INSTITUTOS", motoristas: "ANTONIO JOSE CARDOSO" },
+            { id: 86, marca: "RENAULT", modelo: "KWID", placa: "ROU5A08", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "PCF", lotacao: "PCF", motoristas: "ANTONIO MARCOS FRANÇA" },
+            { id: 87, marca: "RENAULT", modelo: "KWID", placa: "SMQ5G29", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "PCF", lotacao: "PCF", motoristas: "ITALO EUGENIO" },
+            { id: 88, marca: "RENAULT", modelo: "KWID", placa: "SMV0F43", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "PCF", lotacao: "PCF", motoristas: "ENDREW FERNANDO" },
+            { id: 89, marca: "RENAULT", modelo: "KWID", placa: "SHQ8I34", renavam: "", cor: "BRANCO", ano: "N/A", unidade: "PCF", lotacao: "PCF", motoristas: "HALAN MARTINS" }
+        ];
+
+        // --- Config ---
+        const config = {
+            sensitivity: 2500,
+            silenceDelay: 1500,
+            standbyTimeout: 10000, 
+            transcriptClearTime: 4000 
+        };
+
+        const state = {
+            isActive: false,
+            mode: 'IDLE',
+            lastMotion: Date.now(),
+            lastInteraction: Date.now(),
+            isConversing: false,
+            lastContext: null
+        };
+
+        // --- DOM Elements ---
+        const mainInterface = document.getElementById('mainInterface');
+        const camHUD = document.getElementById('camHUD');
+        const camMotionStatus = document.getElementById('camMotionStatus');
+        const videoElement = document.getElementById('liveVideo'); 
+        const motionCanvas = document.getElementById('motionCanvas');
+        const motionCtx = motionCanvas.getContext('2d');
+        const equalizer = document.getElementById('equalizer');
+        const statusText = document.getElementById('statusText');
+        const statusDot = document.getElementById('statusDot');
+        const statusBadge = document.getElementById('statusBadge');
+        const liveTranscript = document.getElementById('liveTranscript');
+        const tomResponse = document.getElementById('tomResponse');
+        const dataCard = document.getElementById('dataCard');
+        const cardContent = document.getElementById('cardContent');
+        const btnStart = document.getElementById('btnStart');
+
+        // --- Globals ---
+        let recognition;
+        let isRecognitionActive = false;
+        let synth = window.speechSynthesis;
+        let tomVoice = null;
+        let transcriptTimeout;
+
+        // --- VISUAL DATA HUD LOGIC ---
+        function hideDataCard() {
+            dataCard.classList.remove('visible');
+        }
+
+        function showDataCard(data) {
+            if (!data) return;
+            cardContent.innerHTML = '';
+            
+            if (data.marca && data.placa) {
+                // It's a Vehicle
+                cardContent.innerHTML = `
+                    <div class="card-row"><span class="card-label">MODELO</span><span class="card-value">${data.modelo}</span></div>
+                    <div class="card-row"><span class="card-label">PLACA</span><span class="card-value">${data.placa}</span></div>
+                    <div class="card-row"><span class="card-label">MOTORISTA</span><span class="card-value">${data.motoristas}</span></div>
+                    <div class="card-row"><span class="card-label">LOTAÇÃO</span><span class="card-value">${data.lotacao}</span></div>
+                    <div class="card-row"><span class="card-label">STATUS</span><span class="card-value text-emerald-400">ATIVO</span></div>
+                `;
+            } else if (Array.isArray(data)) {
+                // It's a List (e.g. Demands)
+                let html = `<div class="text-xs mb-2 text-cyan-300">TOTAL: ${data.length}</div>`;
+                data.slice(0, 3).forEach(d => {
+                    html += `
+                    <div class="mb-2 border-b border-slate-700 pb-1">
+                        <div class="flex justify-between"><span class="card-label">HORA</span><span class="card-value">${d.horario}</span></div>
+                        <div class="flex justify-between"><span class="card-label">SETOR</span><span class="card-value">${d.setor}</span></div>
+                    </div>`;
+                });
+                cardContent.innerHTML = html;
+            }
+
+            dataCard.classList.add('visible');
+            
+            setTimeout(hideDataCard, 8000);
+        }
+
+        // --- WELLIGTON STATUS MANAGEMENT ---
+        function setWelligtonAbsence(reason) {
+            const time = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+            const data = { active: true, reason: reason, time: time };
+            localStorage.setItem('welligton_status', JSON.stringify(data));
+            speak(`Ausência registrada.`);
+        }
+
+        function clearWelligtonAbsence() {
+            localStorage.removeItem('welligton_status');
+            speak("Bem-vindo de volta.");
+        }
+
+        function getWelligtonStatus() {
+            const status = JSON.parse(localStorage.getItem('welligton_status'));
+            if (status && status.active) {
+                return `O Coordenador Welligton saiu às ${status.time}. Motivo: ${status.reason}.`;
+            }
+            return null;
+        }
+
+        // --- FIREBASE FETCH LOGIC ---
+        async function fetchDailyDemands() {
+            try {
+                // Obter data de hoje no formato BR (ex: "28/11/2025") para comparar com o banco
+                const today = new Date().toLocaleDateString('pt-BR');
+                
+                // Fetch collection "demandas"
+                const querySnapshot = await getDocs(collection(db, "demandas"));
+                const demands = [];
+                
+                querySnapshot.forEach((doc) => {
+                    const data = doc.data();
+                    
+                    // FILTRO DE DATA: Só adiciona se a data da demanda for HOJE
+                    // Certifique-se que no Firebase o campo 'data' esteja como string "dd/mm/aaaa"
+                    if (data.data === today) {
+                        demands.push({
+                            horario: data.horario || "Sem horário",
+                            setor: data.setor || "Setor não informado",
+                            // CORREÇÃO: Usando 'Motoristas' com M maiúsculo conforme solicitado
+                            motorista: data.Motoristas || "Motorista não escalado"
+                        });
+                    }
+                });
+                return demands;
+            } catch (error) {
+                console.error("Erro ao buscar demandas:", error);
+                return null;
+            }
+        }
+
+        // --- Initialization ---
+        function loadVoices() {
+            const voices = synth.getVoices();
+            const ptBrVoices = voices.filter(v => v.lang === 'pt-BR');
+
+            // 1. Prioridade: Vozes Neural/WaveNet (mais naturais)
+            tomVoice = ptBrVoices.find(v => v.name.includes('Neural') || v.name.includes('WaveNet'));
+
+            // 2. Segunda Prioridade: Vozes do Google (geralmente de boa qualidade)
+            if (!tomVoice) {
+                tomVoice = ptBrVoices.find(v => v.name.includes('Google'));
+            }
+
+            // 3. Terceira Prioridade: Vozes da Microsoft/Edge (também costumam ser boas)
+            if (!tomVoice) {
+                tomVoice = ptBrVoices.find(v => v.name.includes('Microsoft') || v.name.includes('Edge'));
+            }
+            
+            // 4. Fallback: Qualquer voz pt-BR
+            if (!tomVoice) {
+                tomVoice = ptBrVoices[0];
+            }
+        }
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = loadVoices;
+        }
+
+        window.startSystem = async function() {
+            loadVoices();
+            const overlay = document.getElementById('startOverlay');
+            
+            try {
+                let stream;
+                let hasVideo = false;
+
+                try {
+                    // Tenta tudo primeiro
+                    stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+                    hasVideo = true;
+                } catch (e) {
+                    // Fallback para apenas áudio se vídeo falhar
+                    console.warn("Vídeo não disponível, tentando apenas áudio.", e);
+                    if (e.name === 'NotReadableError' || e.name === 'NotFoundError' || e.name === 'DevicesNotFoundError' || e.name === 'NotAllowedError' || e.name === 'OverconstrainedError') {
+                        alert("Câmera não encontrada ou em uso. Modo apenas voz ativado.");
+                        try {
+                            stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                        } catch (audioErr) {
+                            throw audioErr; // Se falhar audio tambem, lança erro fatal
+                        }
+                    } else {
+                        throw e;
+                    }
+                }
+
+                // UI Transition success
+                overlay.style.opacity = '0';
+                setTimeout(() => overlay.remove(), 500);
+                mainInterface.style.opacity = '1';
+                camHUD.style.opacity = '1';
+
+                state.isActive = true;
+                
+                if (hasVideo) {
+                    videoElement.srcObject = stream;
+                    videoElement.onloadedmetadata = () => {
+                        motionCanvas.width = 64; 
+                        motionCanvas.height = 48;
+                        setMode('SCANNING');
+                        startMotionDetection();
+                    };
+                } else {
+                    // Modo sem vídeo
+                    camHUD.innerHTML = '<div class="flex items-center justify-center h-full text-xs text-slate-500 font-mono-tech">CÂMERA OFFLINE</div>';
+                    setMode('LISTENING'); // Vai direto para escuta/idle, sem scanning visual
+                }
+
+                initSpeechRecognition();
+                startInactivityCheck();
+                
+                console.log("Sistema TOM inicializado com sucesso.");
+
+            } catch (err) {
+                console.error(err);
+                alert("Erro Fatal: Microfone não encontrado ou permissão negada. O sistema não pode iniciar.");
+            }
+        };
+        
+        btnStart.addEventListener('click', window.startSystem);
+
+        // --- Mode Management ---
+        function setMode(mode) {
+            if (state.mode === mode) return;
+            
+            // Play SFX on transition
+            if (mode === 'LISTENING' && state.mode !== 'SPEAKING') playSFX('listening');
+            if (mode === 'STANDBY') playSFX('standby');
+
+            state.mode = mode;
+            document.body.className = `h-screen w-screen flex flex-col items-center justify-center relative ${mode === 'STANDBY' ? 'mode-standby' : ''}`;
+            equalizer.className = `equalizer-container state-${mode.toLowerCase()}`;
+            
+            const uiConfig = {
+                'IDLE': { text: 'INICIANDO', color: 'text-slate-500', dot: 'bg-slate-500', border: 'border-slate-700' },
+                'STANDBY': { text: 'STANDBY', color: 'text-slate-600', dot: 'bg-slate-600', border: 'border-slate-800' },
+                'SCANNING': { text: 'MONITORANDO', color: 'text-cyan-400', dot: 'bg-cyan-400 animate-pulse', border: 'border-cyan-800' },
+                'LISTENING': { text: 'OUVINDO...', color: 'text-emerald-400', dot: 'bg-emerald-400', border: 'border-emerald-800' },
+                'PROCESSING': { text: 'ANALISANDO...', color: 'text-purple-400', dot: 'bg-purple-400 animate-bounce', border: 'border-purple-800' },
+                'SPEAKING': { text: 'RESPONDENDO', color: 'text-blue-400', dot: 'bg-blue-400', border: 'border-blue-800' }
+            };
+
+            const current = uiConfig[mode] || uiConfig['IDLE'];
+            statusText.innerText = current.text;
+            statusText.className = current.color;
+            statusDot.className = `w-2 h-2 rounded-full ${current.dot}`;
+            statusBadge.className = `px-4 py-1 rounded-full bg-slate-900 border ${current.border} text-xs font-bold uppercase flex items-center gap-2 transition-colors duration-300`;
+        }
+
+        // --- Inactivity ---
+        function startInactivityCheck() {
+            setInterval(() => {
+                const now = Date.now();
+                if (state.mode !== 'STANDBY' && 
+                    !state.isConversing &&
+                    state.mode !== 'PROCESSING' &&
+                    state.mode !== 'SPEAKING' &&
+                    (now - state.lastInteraction > config.standbyTimeout)) {
+                    enterStandby();
+                }
+            }, 1000);
+        }
+
+        function enterStandby() { setMode('STANDBY'); hideDataCard(); }
+
+        function wakeUp(triggerType) {
+            if (state.mode === 'STANDBY') {
+                state.lastInteraction = Date.now();
+                setMode('SCANNING');
+                
+                if (triggerType === 'voice') {
+                    speak("Opa, fala comigo.");
+                } else {
+                    speak("Olá, sou o Tom. Como posso ajudar?");
+                }
+            }
+        }
+
+        // --- Vision ---
+        function startMotionDetection() {
+            let lastData = null;
+            setInterval(() => {
+                motionCtx.drawImage(videoElement, 0, 0, motionCanvas.width, motionCanvas.height);
+                const currentData = motionCtx.getImageData(0, 0, motionCanvas.width, motionCanvas.height).data;
+                if (lastData) {
+                    let diff = 0;
+                    for (let i = 0; i < currentData.length; i += 16) diff += Math.abs(currentData[i] - lastData[i]);
+                    
+                    updateHUD(diff > config.sensitivity);
+                    if (diff > config.sensitivity) {
+                        state.lastInteraction = Date.now();
+                        if (state.mode === 'STANDBY') wakeUp('motion');
+                        else if (state.mode === 'SCANNING') handleMotionGreeting();
+                    }
+                }
+                lastData = currentData;
+            }, 300);
+        }
+
+        function updateHUD(hasMotion) {
+            if (hasMotion) {
+                camMotionStatus.innerText = "MOVIMENTO DETECTADO";
+                camMotionStatus.className = "status-text motion-active";
+            } else {
+                camMotionStatus.innerText = "SEM MOVIMENTO";
+                camMotionStatus.className = "status-text motion-inactive";
+            }
+        }
+
+        function handleMotionGreeting() {
+            const now = Date.now();
+            if (now - state.lastMotion > 15000) { 
+                state.lastMotion = now;
+                speak("Olá, sou o Tom. Como posso ajudar?");
+            }
+        }
+
+        // --- Voice Recognition ---
+        function initSpeechRecognition() {
+            const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+            if (!SpeechRecognition) return;
+
+            recognition = new SpeechRecognition();
+            recognition.lang = 'pt-BR';
+            recognition.continuous = true; 
+            recognition.interimResults = true; 
+
+            recognition.onstart = () => {
+                isRecognitionActive = true;
+                if (state.mode !== 'SPEAKING' && state.mode !== 'PROCESSING' && state.mode !== 'STANDBY') setMode('LISTENING');
+            };
+
+            recognition.onresult = (event) => {
+                let interimTranscript = '';
+                let finalTranscript = '';
+                state.lastInteraction = Date.now();
+
+                for (let i = event.resultIndex; i < event.results.length; ++i) {
+                    if (event.results[i].isFinal) {
+                        finalTranscript += event.results[i][0].transcript;
+                        handleFinalSpeech(finalTranscript);
+                    } else {
+                        interimTranscript += event.results[i][0].transcript;
+                    }
+                }
+
+                if (interimTranscript !== '') {
+                    showTranscript(interimTranscript);
+                    if (state.mode === 'STANDBY') {
+                        if (interimTranscript.toLowerCase().includes('olá tom') || interimTranscript.toLowerCase().includes('oi tom')) wakeUp('voice');
+                    } else if (state.mode !== 'SPEAKING' && state.mode !== 'PROCESSING') {
+                        setMode('LISTENING');
+                        state.isConversing = true;
+                    }
+                }
+            };
+
+            recognition.onend = () => {
+                isRecognitionActive = false;
+                if (state.isActive && state.mode !== 'SPEAKING' && state.mode !== 'PROCESSING') {
+                    setTimeout(() => { if (!isRecognitionActive) try { recognition.start(); } catch(e){} }, 200);
+                }
+                if (state.mode === 'LISTENING') setMode('SCANNING');
+            };
+            try { recognition.start(); } catch(e){}
+        }
+
+        async function handleFinalSpeech(text) {
+            const lowerText = text.toLowerCase();
+            showTranscript(text);
+
+            if (lowerText.includes("olá tom") || lowerText.includes("oi tom")) {
+                if (state.mode === 'STANDBY') wakeUp('voice');
+                else speak("Opa, fala comigo.");
+                return;
+            }
+
+            if (lowerText.includes("tom standby") || lowerText.includes("modo de espera")) {
+                enterStandby();
+                return;
+            }
+
+            // --- WELLIGTON ABSENCE LOGIC ---
+            const isWelligton = lowerText.includes("welligton") || lowerText.includes("wellington") || lowerText.includes("uelington");
+            const isIdentityCmd = lowerText.includes("sou") || lowerText.includes("aqui é");
+
+            if (isWelligton && isIdentityCmd) {
+                
+                const isRegistration = lowerText.includes("ausência") || lowerText.includes("saída") || lowerText.includes("vou sair");
+                const hasAction = lowerText.includes("regist") || lowerText.includes("marc") || lowerText.includes("anot") || lowerText.includes("inform");
+
+                if (isRegistration && hasAction) {
+                    let reason = "Motivo não especificado";
+                    const splitters = ["ausência", "motivo", "para", "por conta de", "devido"];
+                    for (let splitWord of splitters) {
+                        if (lowerText.includes(splitWord)) {
+                            const parts = text.split(new RegExp(splitWord, 'i'));
+                            if (parts[1] && parts[1].trim().length > 2) {
+                                reason = parts[1].trim();
+                                break;
+                            }
+                        }
+                    }
+                    reason = reason.replace(/^[^a-zA-Z0-9áéíóúàãõçÁÉÍÓÚÀÃÕÇ]+/, '');
+                    setWelligtonAbsence(reason);
+                    return;
+                }
+
+                if (lowerText.includes("cheguei") || lowerText.includes("voltei") || lowerText.includes("de volta") || lowerText.includes("retornei")) {
+                    clearWelligtonAbsence();
+                    return;
+                }
+            }
+
+            if (lowerText.includes("cadê") || lowerText.includes("onde está") || lowerText.includes("sabe do")) {
+                if (lowerText.includes("welligton") || lowerText.includes("wellington") || lowerText.includes("uelem")) {
+                    const status = getWelligtonStatus();
+                    if (status) {
+                        speak(status);
+                        return;
+                    }
+                }
+            }
+
+            if (state.mode === 'STANDBY') return;
+
+            // --- LOCAL LOOKUP (VISUAL HUD TRIGGER) ---
+            // Check if user mentions a plate or driver in FleetDB
+            const fleetMatch = fleetDatabase.find(v => 
+                lowerText.includes(v.placa.toLowerCase()) || 
+                (v.motoristas && lowerText.includes(v.motoristas.split(' ')[0].toLowerCase()))
+            );
+            
+            if (fleetMatch) {
+                showDataCard(fleetMatch); // Trigger HUD
+                state.lastContext = fleetMatch; // Save context
+            }
+
+            // --- CHECK FOR DEMANDS REQUEST ---
+            if (lowerText.includes("demanda") || lowerText.includes("entrega") || lowerText.includes("serviço")) {
+                setMode('PROCESSING');
+                tomResponse.innerText = "Calculando sarcasmo...";
+                const demands = await fetchDailyDemands();
+                
+                if (demands) {
+                    showDataCard(demands); // Trigger HUD List
+                    askGemini(text, demands);
+                } else {
+                    speak("Não consegui acessar o banco de dados.");
+                    setMode('SCANNING');
+                }
+                return;
+            }
+
+            askGemini(text, null);
+        }
+
+        function showTranscript(text) {
+            liveTranscript.innerText = text;
+            liveTranscript.style.opacity = '1';
+            if (transcriptTimeout) clearTimeout(transcriptTimeout);
+            transcriptTimeout = setTimeout(() => {
+                liveTranscript.style.opacity = '0';
+                setTimeout(() => { liveTranscript.innerText = "..."; }, 1000);
+            }, config.transcriptClearTime);
+        }
+
+        // --- GEMINI ---
+        async function askGemini(prompt, liveDemands) {
+            setMode('PROCESSING');
+            if(!liveDemands) tomResponse.innerText = "Processando...";
+            
+            // Memory Context Logic
+            let contextString = "Nenhum contexto anterior.";
+            if (state.lastContext) {
+                contextString = JSON.stringify(state.lastContext);
+            }
+
+            const fleetContext = JSON.stringify(fleetDatabase);
+            
+            // SAFE LOAD for Vacation Database
+            let vacationContext = "[]";
+            try {
+                // Checking if variable exists before stringifying
+                if (typeof vacationDatabase !== 'undefined') {
+                     vacationContext = JSON.stringify(vacationDatabase);
+                }
+            } catch(e) { console.log('Vacation DB skipped'); }
+            
+            let systemPrompt = `
+                Você é o TOM.
+                PERSONALIDADE: Irônico, brincalhão, levemente debochado, inteligente. Zoar o usuário de leve.
+                CRIADOR: Welligton Ferreira.
+                BASE DE DADOS FROTA 2025 (JSON): ${fleetContext}
+                BASE DE DADOS FÉRIAS 2025 (JSON): ${vacationContext}
+                MEMÓRIA DE CURTO PRAZO: ${contextString}
+
+                REGRAS DE CONTEXTO:
+                - ESTE SETOR É ESTRITAMENTE DE LOGÍSTICA DE TRANSPORTE.
+                - NÃO EXISTEM "ENTREGAS" DE MERCADORIAS. O termo correto é sempre "DEMANDAS DE TRANSPORTE" ou "DESLOCAMENTOS".
+                - Se o usuário falar "entrega", corrija sutilmente ou ignore e use o termo "demanda".
+                - Se o usuário usar pronomes (ele, dele, o carro, o motorista) sem especificar, use a MEMÓRIA DE CURTO PRAZO.
+
+                REGRAS DE RESPOSTA (CURTO E BREVE):
+                1. MÁXIMO 2 FRASES.
+                2. Telegráfico (ex: "Placa X. Motorista João.").
+                3. Papo furado: corte rápido com ironia.
+            `;
+
+            if (liveDemands) {
+                const demandsContext = JSON.stringify(liveDemands);
+                systemPrompt += `
+                DADOS DEMANDAS REAIS: ${demandsContext}
+                INSTRUÇÕES: Conte as demandas. Se > 1, diga "Total de X demandas." Liste Horário, Setor, Motorista.
+                `;
+            }
+            
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+            const data = { contents: [{ parts: [{ text: `${systemPrompt}\nUsuário: "${prompt}"\nTOM:` }] }] };
+
+            try {
+                const response = await fetch(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                
+                if (!response.ok) {
+                    throw new Error(`Erro API: ${response.status}`);
+                }
+
+                const result = await response.json();
+                
+                if (result.candidates && result.candidates[0].content) {
+                    const aiText = result.candidates[0].content.parts[0].text;
+                    tomResponse.innerText = aiText;
+                    speak(aiText);
+
+                    const foundCar = fleetDatabase.find(c => aiText.includes(c.placa) || prompt.toLowerCase().includes(c.placa.toLowerCase()));
+                    if(foundCar) state.lastContext = foundCar;
+                    
+                    // SYNC VISUAL CARD
+                    if (foundCar) showDataCard(foundCar);
+
+                } else {
+                    speak("Deu tela azul aqui.");
+                    setMode('SCANNING');
+                }
+            } catch (error) {
+                console.error(error);
+                speak("Erro de conexão.");
+                setMode('SCANNING');
+            }
+        }
+
+        // --- TTS ---
+        function speak(text) {
+            setMode('SPEAKING');
+            synth.cancel(); 
+            if (isRecognitionActive) try { recognition.stop(); } catch(e){}
+            
+            const cleanText = text.replace(/[*#@_`\-]/g, ' ').replace(/\s+/g, ' ').trim();
+
+            const utterance = new SpeechSynthesisUtterance(cleanText);
+            utterance.lang = 'pt-BR';
+            if (tomVoice) utterance.voice = tomVoice;
+            utterance.pitch = 0.9; 
+            utterance.rate = 1.1; 
+
+            utterance.onend = () => {
+                if (state.mode !== 'STANDBY') setMode('SCANNING');
+                state.isConversing = false;
+                state.lastInteraction = Date.now();
+                if (state.isActive && !isRecognitionActive) {
+                    setTimeout(() => { if (!isRecognitionActive) try { recognition.start(); } catch(e){} }, 200);
+                }
+            };
+            synth.speak(utterance);
+        }
+        
+        console.log("Sistema TOM inicializado. Bases de dados carregadas.");
+    </script>
+</body>
+</html>
